@@ -1,0 +1,53 @@
+# User
+
+## General
+
+* `/frpg` or `/frpg skills` Opens FreeRPG GUI
+* `/frpg help [page #]` Displays all the information above in game
+* `/frpg info` Sends the player a message with a link to a google doc that outlines every skill and general mechanics
+
+## Skill Tree
+* `/frpg globalGUI` Opens the global skill tree GUI
+* `/frpg skillTreeGUI [skillName]` Manually opens a skill tree GUI
+
+## Stats
+* `/frpg statLeaders [skillName] [page #]` Produces list of highest level players in a particular stat
+* `/frpg statLookup [playerName]` Shows the user all the searched player's stat levels and server ranks
+
+<br/><br/>
+
+# Administration
+
+## Configuration
+
+* `/frpg configurationGUI` Manually opens the configuration GUI
+* `/frpg skillConfigGUI [skillName]` Manually opens the skill's configuration GUI
+
+## Experience/ Leveling
+
+* `/frpg expGive [playerName] [skillName] [amount]` Gives any player experience in any skill
+* `/frpg setLevel [playerName] [skillName] [newLevel]` Sets the skill level for any skill of a player
+* `/frpg statReset [playerName] [skillName]` Resets a skill for a given player (this will not refund any tokens or experience)
+* `/frpg setSouls [playerName] [amount]` Sets the amount of souls a player has
+* `/frpg setTokens [playerName] [skillName] [skill/passive] [amount]` or `/frpg setTokens [playerName] global [amount]` Sets the amount of tokens a player has in a particular stat
+* `/frpg saveStats [playerName]` or `/frpg saveStats` Saves a singular player or all players' stats to their stat file. Will update the leaderboard
+* `/frpg setMultiplier [playerName] [multiplier]` Sets the player's personal EXP multiplier (this stacks with perks, the server EXP multiplier, and basically every other multiplier).
+* `/frpg addMultiplier [playerName] [decimal]` Changes the player's personal EXP multiplier by some positive or negative decimal (this stacks with perks, the server EXP multiplier, and basically every other multiplier).
+
+## Toggle
+
+* `/frpg flintToggle` Manually toggles the "flint finder" perk
+* `/frpg speedToggle` Manually toggles the "graceful feet" perk
+* `/frpg potionToggle` Manually toggles the "potion master" perk
+* `/frpg flamePickToggle` Manually toggles the "flame pick" perk
+* `/frpg grappleToggle` Manually toggles the "grappling hook" perk
+* `/frpg hotRodToggle` Manually toggles the "hot rod" perk
+* `/frpg veinMinerToggle` Manually toggles the "vein miner" perk
+* `/frpg megaDigToggle` Manually toggles the "mega dig" perk
+* `/frpg leafBlowerToggle` Manually toggles the "leaf blower" perk
+* `/frpg holyAxeToggle` Manually toggles the "holy axe" perk
+
+## Other
+
+* `/frpg resetCooldown [playerName] [skillName]` Sets a skill's current cooldown to 0 seconds
+/frpg enchantItem [level] - tries to enchant an item in your hand with a given enchantment level
