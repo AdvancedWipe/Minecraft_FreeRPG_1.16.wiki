@@ -1,6 +1,6 @@
 # Wiki Pages
 
-*
+* [Skill Tree](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/wiki/Skill-Trees)
  
 # Links
 
