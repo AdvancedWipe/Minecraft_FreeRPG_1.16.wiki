@@ -1,4 +1,4 @@
-# Global Skill Tree
+# Global
 
 Once the global skill tree is complete, any global token earned increases your total EXP multiplier instead. By default, the increase is +1% EXP per global token.
 
@@ -16,7 +16,7 @@ Once the global skill tree is complete, any global token earned increases your t
 | Avatar |Soul Harvesting| 1      |10% chance to nullify a killing blow and grant all in game buffs for 10s. This will save you in virtually every case.|
 |Master of the Arts|Reincarnation+, Avatar| 1      |All ability cooldowns are decreased by 33.3333%|
 
-# Digging Skill Tree
+# Digging
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -30,7 +30,7 @@ Once the global skill tree is complete, any global token earned increases your t
 | Shovel Knight | Soul Stealer (Level 2) | 1 | Shovels do double damage |
 | Mega Dig| 10 invested digging skill tokens total | 1 | When using your ability, a 3x3 grid is broken instead of 1 block. (20% of normal treasure chance under default settings) |
 
-# Woodcutting Skill Tree
+# Woodcutting
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -44,7 +44,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Leaf Blower|<p>Leaf Scavenger</p><p>Level 2</p>|1|Breaking a leaf block now breaks many leaf blocks on a tree at once|
 |Able Axe|10 invested woodcutting skill tokens total|1|Double Drops, Zealous Roots, and Hidden Knowledge now apply to Timber at half effectiveness. I.e a 20% double drop chance will be 10%.|
 
-# Mining Skill Tree
+# Mining
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -59,7 +59,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Demolition Man|<p>Bomb-boyage</p><p>Level 2</p>|1|No damage is taken from tnt explosions (creepers should still do damage)|
 |Triple Trouble|10 invested mining skill tokens total|1|All double drops are converted into triple drops|
 
-# Farming Skill Tree
+# Farming
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -74,7 +74,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Growth Hormones|<p>Carnivore</p><p>Level 2</p>|1|Baby animals can be instantly grown using sugar|
 |One with Nature|10 invested farming skill tokens total|1|Gain Regeneration 1 when standing still on a grass block.|
 
-# Fishing Skill Tree
+# Fishing
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -89,7 +89,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Hot Rod|<p>Fisherman’s Diet</p><p>Level 2</p>|1|Changes some of the drops in the fishing tables. See the pastebin link in “Scavenger”|
 |Fish Person|10 invested fishing skill tokens total|1|Permanent night vision and dolphin’s grace buffs when in the water|
 
-# Archery Skill Tree
+# Archery
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -103,7 +103,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Crossbow Rapid Load|<p>Explosive Arrows</p><p>Level 2</p>|1|Crossbows load instantly while ability is active|
 |Deadly Strike|10 invested Archery skill tokens total|1|Fireworks from crossbows deal double damage|
 
-# Beast Mastery Skill Tree
+# Beast Mastery
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -117,7 +117,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Identify|<p>Keep Away</p><p>Level 2</p>|1|Using a compass on a horse and a wolf will now display their stats in chat|
 |Adrenaline Boost|10 invested Beast Mastery skill tokens total|1|Spur Kick speed buff goes from speed II to speed III|
 
-# Swordsmanship Skill Tree
+# Swordsmanship
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -131,7 +131,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Sharper!|<p>Killing Frenzy</p><p>Level 2</p>|1|Swift Strikes ability now adds 1 level of sharpness to your sword (no maximum)|
 |Sword Mastery|10 invested Swordsmanship skill tokens total|1|All swords permanently do +2 damage (+1 heart)|
 
-# Defense Skill Tree
+# Defense
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -146,7 +146,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |<p>Stronger Legs</p><p></p>|<p>Stiffen+</p><p>Level 2</p>|1|Stone solid now gives slowness I instead of slowness IV|
 |Hearty|10 invested defense skill tokens total|1|+2 Hearts permanently. This adds 2 hearts to the baseHP value defined in the config by the server admin.|
 
-# Axe Mastery Skill Tree
+# Axe Mastery
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -160,7 +160,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Better Crits|<p>Warrior Blood</p><p>Level 2</p>|1|Divine Crits now have a 1.6x multiplier instead of 1.25x.|
 |Axe Man|10 invested Axe Mastery skill tokens total|1|Axes permanently do +2 damage (+1 heart)|
 
-# Repair Skill Tree
+# Repair
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -169,7 +169,7 @@ Once the global skill tree is complete, any global token earned increases your t
 |Resourceful|<p>Salvaging</p><p>Level 2</p>|5|<p>+10% chance of keeping materials when repairing (up to 50% chance).</p><p>Experience is still gained when materials are saved.</p><p>You need at least one of the corresponding repair material in your inventory to attempt to repair an item.</p>|
 |Magic Repair Mastery|10 invested repair skill tokens total|1|<p>Enchants on an item are guaranteed to be kept upon repair.</p><p>Without this perk, every enchant on the repaired item will decrease by one level when attempting to repair.</p>|
 
-# Agility Skill Tree
+# Agility
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -178,29 +178,29 @@ Once the global skill tree is complete, any global token earned increases your t
 |Resourceful|<p>Steel Bones</p><p>Level 2</p>|5|<p>-10% fall damage taken per level (up to -50% fall damage).</p><p>This stacks additively with roll, at max level no fall damage will be taken on rolls.</p>|
 |Graceful Feet|10 invested agility skill tokens total|1|<p>Permanent speed I buff. This can be overwritten with a better speed buff. The refresh rate on the speed I buff is rather slow to prevent server overload, so it may take some time to regain your speed I buff after a speed II buff ends.</p><p>This can be worked around by toggling graceful feet on and off immediately after a speed II buff ends.</p>|
 
-# Alchemy Skill Tree
+# Alchemy
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Half-life+|N/A|N/A|Increases duration of potions when used. This has no cap.|
-|Alchemical Summoning|N/A|5|<p>Gain the ability to craft new potions in a crafting table.</p><p>Level 1: Water breathing</p><p>Level 2: Speed</p><p>Level 3: Fire Resistance</p><p>Level 4: Healing Potion</p><p>Level 5: Strength Potion</p>|
-|Ancient Knowledge|<p>Alchemical Summoning</p><p>Level 2</p>|5|<p>Unlocks new potion brewing recipes:</p><p>Level 1: Hero of the Village (Ingredient: Emerald)</p><p>Level 2: Mining Fatigue (Ingredient: Slimeball)</p><p>Level 3: Haste (Ingredient: Clock)</p><p>Level 4: Wither (Ingredient: Poisonous Potato)</p><p>Level 5: Resistance (Ingredient: Golden Apple)</p><p></p><p>Brewing custom potions is a bit finicky, you need to left click the appropriate item into the brewing stand (no shift click/right click drop). </p><p></p><p>All potions can be upgraded/extended and made into splash/lingering.</p>|
-|Potion Master|10 invested alchemy skill tokens total|1|<p>All potion effects are increased in level by 1.</p><p></p><p>This effect occurs when you drink the potion, not when you brew it.</p><p>It should not apply for negative buffs such as poison.</p>|
+|Alchemical Summoning|N/A|5| Gain the ability to craft new potions in a crafting table. Level 1: Water breathing Level 2: Speed Level 3: Fire Resistance Level 4: Healing Potion Level 5: Strength Potion |
+|Ancient Knowledge| Alchemical Summoning Level 2 |5| Unlocks new potion brewing recipes: Level 1: Hero of the Village (Ingredient: Emerald) Level 2: Mining Fatigue (Ingredient: Slimeball) Level 3: Haste (Ingredient: Clock) Level 4: Wither (Ingredient: Poisonous Potato) Level 5: Resistance (Ingredient: Golden Apple) Brewing custom potions is a bit finicky, you need to left click the appropriate item into the brewing stand (no shift click/right click drop). All potions can be upgraded/extended and made into splash/lingering. |
+|Potion Master|10 invested alchemy skill tokens total|1| All potion effects are increased in level by 1. This effect occurs when you drink the potion, not when you brew it. It should not apply for negative buffs such as poison. |
 
-# Smelting Skill Tree
-
-| **Perk**            | **Preconditions**| **Levels** | **Description** |
-|-----------------|-----|--------|-------------|
-|Fuel Speed|N/A|N/A|<p>Increases cooking speed. This has no cap but it is asymptotic.</p><p>In other words, going from +0% to +100% reduces the time by ½ , but going from +100% to +200% only reduces the time by ⅙.</p><p>(Diminishing returns)</p>|
-|Fuel Efficiency|N/A|5|<p>Fuel lasts +20% longer per level (up to 100% longer).</p><p>In other words, if coal burns 8 blocks, at +100% fuel length, it will burn through 16 blocks.</p>|
-|Double Smelt|<p>Fuel Efficiency</p><p>Level 2</p>|5|<p>+5% chance for smelted ore to be doubled (up to +25%).</p><p>The doubling occurs when the item is smelted in the furnace, not when the items are taken out.</p>|
-|Flame Pickaxe|10 invested smelting skill tokens total|1|<p>Mined ores are instantly smelted, as well as a few other blocks turn into their “cooked” variant.</p><p>All effected blocks are listed in this code chunk:</p><p><https://pastebin.com/23Bir32v> (OUTDATED)</p>|
-
-# Enchanting Skill Tree
+# Smelting
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
-|Quicker Development|N/A|N/A|<p>All minecraft XP gained is increased.</p><p>Consequently, the XP you drop on death is decreased, to prevent suicide to increase XP gain.</p>|
-|Efficient Enchanting|N/A|5|<p>Levels needed to enchant and repair are decreased by 1 XP level per level.</p><p>Anvils have a minimum cost of 2 levels.</p><p>This currently does not work for renaming items.</p>|
-|Booksmart|<p>Efficient Enchanting</p><p>Level 2</p>|5|<p>Unlocks the ability to craft enchantment books.</p><p>Level 1: Power I and Efficiency I</p><p>Level 2: Sharpness I and Protection I</p><p>Level 3: Luck of the Sea I and Lure I</p><p>Level 4: Frost Walker I and Depth Strider I</p><p>Level 5:Mending and Fortune I</p>|
+|Fuel Speed|N/A|N/A| Increases cooking speed. This has no cap but it is asymptotic. In other words, going from +0% to +100% reduces the time by ½ , but going from +100% to +200% only reduces the time by ⅙.</p><p>(Diminishing returns) |
+|Fuel Efficiency|N/A|5| Fuel lasts +20% longer per level (up to 100% longer). In other words, if coal burns 8 blocks, at +100% fuel length, it will burn through 16 blocks.|
+|Double Smelt|Fuel Efficiency Level 2|5|+5% chance for smelted ore to be doubled (up to +25%). The doubling occurs when the item is smelted in the furnace, not when the items are taken out.|
+|Flame Pickaxe|10 invested smelting skill tokens total|1|Mined ores are instantly smelted, as well as a few other blocks turn into their “cooked” variant.All effected blocks are listed in this code chunk:<https://pastebin.com/23Bir32v> (OUTDATED)|
+
+# Enchanting
+
+| **Perk**            | **Preconditions**| **Levels** | **Description** |
+|-----------------|-----|--------|-------------|
+|Quicker Development|N/A|N/A|All minecraft XP gained is increased. Consequently, the XP you drop on death is decreased, to prevent suicide to increase XP gain.|
+|Efficient Enchanting|N/A|5|Levels needed to enchant and repair are decreased by 1 XP level per level. Anvils have a minimum cost of 2 levels. his currently does not work for renaming items.|
+|Booksmart|Efficient Enchanting Level 2|5|Unlocks the ability to craft enchantment books. (Level 1: Power I and Efficiency I), (Level 2: Sharpness I and Protection I), (Level 3: Luck of the Sea I and Lure I), (Level 4: Frost Walker I and Depth Strider I), (Level 5:Mending and Fortune I) |
 |Immortal Experience|10 invested enchanting skill tokens total|1|Keep experience on death turned on for the player|
