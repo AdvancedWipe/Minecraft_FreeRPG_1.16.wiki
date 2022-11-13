@@ -75,8 +75,8 @@ Experience for this skill tree can be earned by **breaking crops, killing passiv
 |Double Drops (Animals)|N/A|2000|Increases chance of receiving double drops from killing animals (most passive mobs, like pigs, cows, sheep, etc.)|
 |Better Fertilizer|N/A|5|+10% chance per level to not consume bonemeal (up to 50%)|
 |Animal Farm|N/A|5|  Ability to craft animal spawn eggs The spawn eggs are as follows: Level 1: Cows Level 2: Bees Level 3: Mooshroom Level 4: Horses Level 5: Slime   |
-|Farmer’s Diet|  Better Fertilizer Level 2   |5|  Farm food restores +20% hunger and saturation per level A list of “farm food” can be found here: <https://pastebin.com/UZQkSKdV>   |
-|Carnivore|  Animal Farm Level 2   |5|  Meat food restore s +20% hunger and saturation per level A list of “meat food” can be found here: <https://pastebin.com/tmy7UipN>   |
+|Farmer’s Diet|  Better Fertilizer Level 2   |5|  Farm food restores +20% hunger and saturation per level. A list of “farm food” can be found in the [perkConfig.yml](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/blob/2301f9fbbea164e581973130d62509f891cb0103/src/main/resources/perkConfig.yml#L775-L809) file.|
+|Carnivore|  Animal Farm Level 2   |5|  Meat food restore s +20% hunger and saturation per level. A list of “meat food” can be found in the [perkConfig.yml](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/blob/2301f9fbbea164e581973130d62509f891cb0103/src/main/resources/perkConfig.yml#L812-L841) file. |
 |Green Thumb|  Farmer’s Diet Level 2   |1|Crops replanted by natural regeneration can now be fully grown including melons/pumpkins (melons/pumpkins have 50% chance to be fully grown)|
 |Growth Hormones|  Carnivore Level 2   |1|Baby animals can be instantly grown using sugar|
 |One with Nature|10 invested farming skill tokens total|1|Gain Regeneration 1 when standing still on a grass block.|
@@ -90,9 +90,9 @@ Experience for this skill tree can be earned by **using a fishing rod to do fish
 |Super Bait Duration|N/A|N/A|Increases length of Natural Regeneration ability by 0.02s|
 |Double catches|N/A|2000|Increases chance to receive a double drop by 0.05%|
 |Treasure Finder|N/A|2000|  Decreases chance of finding junk by 0.005% Increases chance of finding treasure by 0.005%   |
-|Rob|N/A|5|  +15% chance to pull an item off a mob per level. What can be pulled off each mob is can be found in this code: <https://pastebin.com/EXrx7Y5A>   |
-|Scavenger|N/A|5|  Unlocks Tiered treasures each level. A list of all default items in each tier can be found here: <https://pastebin.com/6szRNUJA>   |
-|Fisherman’s Diet|  Rob Level 2   |5|  Fish restore +20% hunger and saturation per level. A list of “fish” can be found here: <https://pastebin.com/1wvmEVMF>   |
+|Rob|N/A|5|  +15% chance to pull an item off a mob per level. Items that can be robbed are listed in the [perkConfig.yml](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/blob/2301f9fbbea164e581973130d62509f891cb0103/src/main/resources/perkConfig.yml#L888-L1223) file. |
+|Scavenger|N/A|5|  Unlocks Tiered treasures each level. A list of all default items in each tier can be found in the [perkConfig.yml](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/blob/2301f9fbbea164e581973130d62509f891cb0103/src/main/resources/perkConfig.yml#L1226-L1430) file.|
+|Fisherman’s Diet|  Rob Level 2   |5|  Fish restore +20% hunger and saturation per level. A list of “fish” can be found in the [perkConfig.yml](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/blob/2301f9fbbea164e581973130d62509f891cb0103/src/main/resources/perkConfig.yml#L1433-L1457) file. |
 |Filtration|  Filtration Level 2   |5|  Higher Tier Loot because more common, Lower Tier loot becomes less common. There are MANY cases for what the distribution could look like.   |
 |Grappling Hook|  Scavenger Level 2   |1|Fishing rods now act as grappling hooks (can still fish with them)|
 |Hot Rod|  Fisherman’s Diet Level 2   |1|Changes some of the drops in the fishing tables. See the pastebin link in “Scavenger”|
@@ -142,7 +142,7 @@ Experience for this skill tree can be earned by **killing entities with a sword.
 |Killing Spree|N/A|5|Killings a hostile mob with a sword provides +2 s of strength I per level|
 |Adrenaline+|  Adrenaline Level 2   |5|  +20% of the speed I buff from adrenaline is now speed II. The speed II is given immediately after the kill, and eventually changes to speed I if applicable   |
 |Killing Frenzy|  Killing Spree Level 2   |5|  +20% of the strength I buff from killing spree is now strength II. The strength II is given immediately after the kill, and eventually changes to strength I if applicable   |
-|Thirst for Blood|  Adrenaline+ Level 2   |1|  Killing some aggressive mobs with a sword restores hunger. A list of mobs can be found here: <https://pastebin.com/0Z9zEx2V>   |
+|Thirst for Blood|  Adrenaline+ Level 2   |1|  Killing some aggressive mobs with a sword restores hunger. A list of mobs can be found in the [perkConfig.yml](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/blob/2301f9fbbea164e581973130d62509f891cb0103/src/main/resources/perkConfig.yml#L1969-L1984) file.  |
 |Sharper!|  Killing Frenzy Level 2   |1|Swift Strikes ability now adds 1 level of sharpness to your sword (no maximum)|
 |Sword Mastery|10 invested Swordsmanship skill tokens total|1|All swords permanently do +2 damage (+1 heart)|
 
