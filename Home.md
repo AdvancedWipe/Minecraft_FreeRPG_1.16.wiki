@@ -11,5 +11,5 @@
 # Download
 
 * [FreeRPG on Modrinth](https://modrinth.com/plugin/freerpg/versions)
-* [Github Releases](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/releases)
+* [FreeRPG on Github Releases](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/releases)
 
