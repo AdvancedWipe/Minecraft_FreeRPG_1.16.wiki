@@ -30,18 +30,16 @@ play experience, please contribute them by opening an [issue](https://github.com
 * `beastMastery` (starts at **line 551**) related configuration about the Beast Mastery Skill. Change certain amounts of experience gained when taming/killing entities.
 * `swordsmanship` (starts at **line 638**) related configuration about the Swordsmanship Skill. Change certain amounts of experience gained when killing entities.
 * `defense` (starts at **line 721**) related configuration about the Defense Skill. Change certain amounts of experience gained when killing entities, taking damage, etc.
-* `axeMastery` (starts at **line 807**) related configuration about the Axe Mastery Skill. Change certain amounts of experience gained when killing entities.
-* `axeMastery` (starts at **line 807**) related configuration about the Axe Mastery Skill. Change certain amounts of experience gained when killing entities.
+* `axeMastery` (starts at **line 807**) related configuration about the Axe Mastery Skill. Change certain amounts of experience.
+* `repair` (starts at **line 890**) related configuration about the Repair Skill. Change certain amounts of experience gained when killing entities.
 
-* `axeMastery` (starts at **line 807**) related configuration about the Axe Mastery Skill. Change certain amounts of experience gained when killing entities.
+* `agility` (starts at **line 942**) related configuration about the Agility Skill. Change certain amounts of experience gained when killing entities.
 
-* `axeMastery` (starts at **line 807**) related configuration about the Axe Mastery Skill. Change certain amounts of experience gained when killing entities.
+* `alchemy` (starts at **line 950**) related configuration about the Alchemy Skill. Define custom crafting recipes, custom potions and change certain amounts of experience.
 
-* `axeMastery` (starts at **line 807**) related configuration about the Axe Mastery Skill. Change certain amounts of experience gained when killing entities.
+* `smelting` (starts at **line 1057**) related configuration about the Smelting Skill. Change certain amounts of experience gained when killing entities.
 
-* `axeMastery` (starts at **line 807**) related configuration about the Axe Mastery Skill. Change certain amounts of experience gained when killing entities.
-
-* `axeMastery` (starts at **line 807**) related configuration about the Axe Mastery Skill. Change certain amounts of experience gained when killing entities.
+* `enchanting` (starts at **line 1100**) related configuration about the Enchanting Skill. Define custom crafting recipes and change certain amounts of experience.
 
 
 **Note:** A mob farm multiplier exists that reduces the experience gain from killing mobs in mob farms (Mob farms are determined by entity density)
