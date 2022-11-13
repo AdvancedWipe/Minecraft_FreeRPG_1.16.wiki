@@ -1,6 +1,7 @@
 # Wiki Pages
 
 * [Skill Tree](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/wiki/Skill-Trees)
+* [Commands](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/wiki/Commands)
 * [How to Install & Configure](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/wiki/How-to-Install-&-Configure)
  
 # Links
