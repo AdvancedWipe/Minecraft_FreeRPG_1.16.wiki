@@ -12,7 +12,8 @@
   * Custom crafting recipes for mob eggs
   * Custom crafting recipes for tipped arrows, without requiring dragon's breath
   * Ability to check horse stats
-  * Much more detailed in the [information page](https://docs.google.com/document/d/1R1nfpqAswGoeWlEdi_hxcUUXmTNOelmtrxxpOGZyoUo/edit) (redirect to docs.google.com)
+  
+More detailed information can be found under [Skill Tree](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/wiki/Skill-Trees) in this wiki.
  
 ## Admin Features
 
