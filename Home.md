@@ -1,6 +1,4 @@
-# FreeRPG Wiki
-
-## Player Features
+# Player Features
 
   * Intuitive experience gain
   * 3 different token types to be invested in each skill tree
@@ -15,7 +13,7 @@
   
 More detailed information can be found under [Skill Tree](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/wiki/Skill-Trees) in this wiki.
  
-## Admin Features
+# Admin Features
 
   * Experience curve control
   * Complete experience drop control
@@ -26,7 +24,7 @@ More detailed information can be found under [Skill Tree](https://github.com/Adv
   * Ability to control custom recipes inputs and outputs
   * Ability to control the custom potions effect, duration, ingredient, and color
 
-## Config, Permissions & Usage
+# Config, Permissions & Usage
 
   * For the permissions check the plugin.yml file in this repository.
   * Commands 
