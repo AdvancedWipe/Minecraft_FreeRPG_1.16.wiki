@@ -2,7 +2,6 @@
 
 Once the global skill tree is complete, any global token earned increases your total EXP multiplier instead. By default, the increase is +1% EXP per global token.
 
-
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----------------------------------------------------------|--------|-------------|
 | Gatherer        | N/A | 1 | +20% EXP earned in Digging, Woodcutting, Mining, Farming, and Fishing|
@@ -18,6 +17,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Digging
 
+Experience for this skill tree can be earned by **breaking blocks with a shovel (like dirt or sand).**
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 | Big Dig Duration| N/A | N/A | Increased length of the Big Dig ability by 0.02s |
@@ -32,6 +33,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Woodcutting
 
+Experience for this skill tree can be earned by **cutting down trees, mushrooms or by breaking leaves.**
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Timber Duration|N/A|N/A|Increases length of the Timber ability by 0.02s|
@@ -45,6 +48,8 @@ Once the global skill tree is complete, any global token earned increases your t
 |Able Axe|10 invested woodcutting skill tokens total|1|Double Drops, Zealous Roots, and Hidden Knowledge now apply to Timber at half effectiveness. I.e a 20% double drop chance will be 10%.|
 
 # Mining
+
+Experience for this skill tree can be earned by **breaking blocks for example like mining stone, obsidian or different ores.**
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -61,6 +66,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Farming
 
+Experience for this skill tree can be earned by **breaking crops, killing passive animals, breeding animals or using a composter.**
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Natural Regeneration Duration|N/A|N/A|Increases length of Natural Regeneration ability by 0.02s|
@@ -75,6 +82,8 @@ Once the global skill tree is complete, any global token earned increases your t
 |One with Nature|10 invested farming skill tokens total|1|Gain Regeneration 1 when standing still on a grass block.|
 
 # Fishing
+
+Experience for this skill tree can be earned by **using a fishing rod to do fishing or by killing fish.**
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -91,6 +100,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Archery
 
+Experience for this skill tree can be earned by **shooting and killing using a bow.**
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Rapid Fire Duration|N/A|N/A|Increases length of the Rapid Fire ability by 0.02s|
@@ -104,6 +115,8 @@ Once the global skill tree is complete, any global token earned increases your t
 |Deadly Strike|10 invested Archery skill tokens total|1|Fireworks from crossbows deal double damage|
 
 # Beast Mastery
+
+Experience for this skill tree can be earned by **taming animals, riding horses or fighting with dogs.**
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -119,6 +132,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Swordsmanship
 
+Experience for this skill tree can be earned by **killing entities with a sword.**
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Swift Strikes Duration|N/A|N/A|Increases length of Swift Strikes ability by 0.02s|
@@ -132,6 +147,8 @@ Once the global skill tree is complete, any global token earned increases your t
 |Sword Mastery|10 invested Swordsmanship skill tokens total|1|All swords permanently do +2 damage (+1 heart)|
 
 # Defense
+
+Experience for this skill tree can be earned by **killing entities, crafting armor or taking damage.**
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -148,6 +165,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Axe Mastery
 
+Experience for this skill tree can be earned by **killing entities with an axe.**
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Great Axe Duration|N/A|N/A|Great Axe ability duration increased by 0.02s|
@@ -162,6 +181,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Repair
 
+Experience for this skill tree can be earned by repairing items by **right clicking an iron block, salvaging items by sneak-right clicking a gold block.**
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Proficiency|N/A|N/A|  Materials restore more durability on repair. The percentage repaired differs for every item you repair, but the durability repaired increases linearly with repair level in all cases.   |
@@ -170,6 +191,8 @@ Once the global skill tree is complete, any global token earned increases your t
 |Magic Repair Mastery|10 invested repair skill tokens total|1|  Enchants on an item are guaranteed to be kept upon repair. Without this perk, every enchant on the repaired item will decrease by one level when attempting to repair.   |
 
 # Agility
+
+Experience for this skill tree can be earned by **walking/sprinting around or by taking fall damage.**
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
@@ -180,6 +203,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Alchemy
 
+Experience for this skill tree can be earned by **brewing potions or using potions.**
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Half-life+|N/A|N/A|Increases duration of potions when used. This has no cap.|
@@ -189,6 +214,8 @@ Once the global skill tree is complete, any global token earned increases your t
 
 # Smelting
 
+Experience for this skill tree can be earned by **smelting items in a furnace or blast furnace or by cooking items in a smoker**.
+
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
 |Fuel Speed|N/A|N/A| Increases cooking speed. This has no cap but it is asymptotic. In other words, going from +0% to +100% reduces the time by ½ , but going from +100% to +200% only reduces the time by ⅙. (Diminishing returns) |
@@ -197,6 +224,8 @@ Once the global skill tree is complete, any global token earned increases your t
 |Flame Pickaxe|10 invested smelting skill tokens total|1|Mined ores are instantly smelted, as well as a few other blocks turn into their “cooked” variant.All effected blocks are listed in this code chunk:<https://pastebin.com/23Bir32v> (OUTDATED)|
 
 # Enchanting
+
+Experience for this skill tree can be earned by **gathering Xp droped by entities or by enchanting items**.
 
 | **Perk**            | **Preconditions**| **Levels** | **Description** |
 |-----------------|-----|--------|-------------|
