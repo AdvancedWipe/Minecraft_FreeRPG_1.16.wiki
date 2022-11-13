@@ -5,5 +5,4 @@
 - [Skill trees](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/wiki/Skill-Trees)
 
 ## Administration
-- [How to Install]()
-- [How to Configure]()
+- [How to Install & Configure](https://github.com/AdvancedWipe/Minecraft_FreeRPG_1.16/wiki/How-to-Install-&-Configure)
