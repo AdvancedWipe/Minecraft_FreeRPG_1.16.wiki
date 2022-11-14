@@ -4,7 +4,9 @@
 
 * `/frpg` or `/frpg skills` Opens FreeRPG GUI
 * `/frpg help [page #]` Displays all the information above in game
-* `/frpg info` Sends the player a message with a link to a google doc that outlines every skill and general mechanics
+* `/frpg info` Sends the player a message with a link to this wiki.
+
+**Note**: All commands below open some part of the GUI provided by the plugin. The menu, following commands open, can be opened by clicking on the items in the GUI opened by typing `/frpg`. You may interpret below commands as some kind of shortcut for the user.
 
 ## Skill Tree
 * `/frpg globalGUI` Opens the global skill tree GUI
@@ -14,14 +16,16 @@
 * `/frpg statLeaders [skillName] [page #]` Produces list of highest level players in a particular stat
 * `/frpg statLookup [playerName]` Shows the user all the searched player's stat levels and server ranks
 
-<br/><br/>
-
-# Administration
-
 ## Configuration
 
 * `/frpg configurationGUI` Manually opens the configuration GUI
 * `/frpg skillConfigGUI [skillName]` Manually opens the skill's configuration GUI
+
+<br/><br/>
+
+# Administration
+
+The below commands can only be used by a server operator.
 
 ## Experience/ Leveling
 
