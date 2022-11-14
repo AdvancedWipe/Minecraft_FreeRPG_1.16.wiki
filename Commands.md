@@ -18,8 +18,26 @@
 
 ## Configuration
 
+**Note**: To access the configuration menu, type `/frpg` and select the Restone Dust. This will open the global configuration menu for you.
+
 * `/frpg configurationGUI` Manually opens the configuration GUI
+
+**Note**: To access the configuration menu, type `/frpg` and select a skill and click the Restone Dust. This will open the configuration menu for the skill you selected, here you can enable/disable the skill's ability or perks.
+
 * `/frpg skillConfigGUI [skillName]` Manually opens the skill's configuration GUI
+
+## Toggle
+
+* `/frpg flintToggle` Manually toggles the "flint finder" perk
+* `/frpg speedToggle` Manually toggles the "graceful feet" perk
+* `/frpg potionToggle` Manually toggles the "potion master" perk
+* `/frpg flamePickToggle` Manually toggles the "flame pick" perk
+* `/frpg grappleToggle` Manually toggles the "grappling hook" perk
+* `/frpg hotRodToggle` Manually toggles the "hot rod" perk
+* `/frpg veinMinerToggle` Manually toggles the "vein miner" perk
+* `/frpg megaDigToggle` Manually toggles the "mega dig" perk
+* `/frpg leafBlowerToggle` Manually toggles the "leaf blower" perk
+* `/frpg holyAxeToggle` Manually toggles the "holy axe" perk
 
 <br/><br/>
 
@@ -37,19 +55,6 @@ The below commands can only be used by a server operator.
 * `/frpg saveStats [playerName]` or `/frpg saveStats` Saves a singular player or all players' stats to their stat file. Will update the leaderboard
 * `/frpg setMultiplier [playerName] [multiplier]` Sets the player's personal EXP multiplier (this stacks with perks, the server EXP multiplier, and basically every other multiplier).
 * `/frpg addMultiplier [playerName] [decimal]` Changes the player's personal EXP multiplier by some positive or negative decimal (this stacks with perks, the server EXP multiplier, and basically every other multiplier).
-
-## Toggle
-
-* `/frpg flintToggle` Manually toggles the "flint finder" perk
-* `/frpg speedToggle` Manually toggles the "graceful feet" perk
-* `/frpg potionToggle` Manually toggles the "potion master" perk
-* `/frpg flamePickToggle` Manually toggles the "flame pick" perk
-* `/frpg grappleToggle` Manually toggles the "grappling hook" perk
-* `/frpg hotRodToggle` Manually toggles the "hot rod" perk
-* `/frpg veinMinerToggle` Manually toggles the "vein miner" perk
-* `/frpg megaDigToggle` Manually toggles the "mega dig" perk
-* `/frpg leafBlowerToggle` Manually toggles the "leaf blower" perk
-* `/frpg holyAxeToggle` Manually toggles the "holy axe" perk
 
 ## Other
 
